@@ -1,0 +1,2 @@
+ANOVA (Return Rate across Return Types):
+F-statistic: 2648.8358, P-value: 0.0000e+00

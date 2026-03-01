@@ -1,0 +1,8 @@
+STATISTICAL ANALYSIS RESULTS
+==============================
+
+T-test (Processing Time - Genuine vs Fraud):
+T-statistic: -69.3489, P-value: 3.9417e-189
+
+Chi-square (Category vs Fraud):
+Chi2: 957.8578, P-value: 1.8587e-201

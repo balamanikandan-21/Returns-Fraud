@@ -1,0 +1,6 @@
+OPERATIONAL IMPACT SUMMARY
+==============================
+Genuine Avg Processing Time: 2.09 hrs
+Fraud Avg Processing Time: 6.63 hrs
+Delay Impact: +4.55 hrs per fraudulent return
+Estimated Yearly Ops Cost Overrun: $170,527.76

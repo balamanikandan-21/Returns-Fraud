@@ -1,0 +1,4 @@
+Risk_Level,SLA_Hours,Action
+LOW RISK,1.0,Basic check
+MEDIUM RISK,2.5,Standard check
+HIGH RISK,5.0,Full check
